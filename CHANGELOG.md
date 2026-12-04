@@ -1,5 +1,32 @@
 # Changes
 
+## 0.15.14 — 2026-12-04
+
+- Online access replaces Move online: your PC keeps your projects and its own dashboard, and Online access (in Your PC) lets you use that dashboard from your phone or another computer, on or off whenever you like.
+- A project's page leads with Working now; Needs you cards say what is wrong and offer the button that fixes it.
+- Projects without GitHub keep your own folder up to date after each merge (Folder sync, in Settings).
+- Safer by default: every command an AI runs is read in full before it runs, installs run only on the files you approved, and the assistant's merges and saves never write outside a task's own Git data.
+- Faster and steadier on Windows.
+- Setup no longer stalls after Accept and start, Claude on your own API key is no longer held back by your plan's limit, and a new project folder keeps working after its first merge.
+
+## 0.15.13 — 2026-10-30
+
+- Move online again after Stay on this PC works, and Open my dashboard on its last screen closes it; Open your browser again opens even with the old tab still there.
+- New task opens your project's Assistant. A project's page has Tasks and Milestones and Plan tabs, with Working now naming what is at work.
+- The assistant starts its new version itself after an update. Mac and Linux open and close their windows as Windows does. An install without a screen shows its link.
+
+## 0.15.12 — 2026-10-29
+
+- After you take your PC offline from the online dashboard, the Opening AI Dev Assistant screen shows until your PC's own dashboard opens; Close this window on Move online's last screen closes it at once.
+
+## 0.15.11 — 2026-10-29
+
+- Your PC offers Move online alone when it was linked to your account before, even after a reinstall, and Ask to join otherwise. Move online no longer sends again the files your account already has; the opening screen shows above the install window.
+
+## 0.15.10 — 2026-10-29
+
+- After an Uninstall and reinstall, Move online works again with your existing account. Your PC offers Ask to join for anyone without an account. Welcome back shows only your current projects. Move online takes a few seconds instead of a minute.
+
 ## 0.15.9
 
 - After Release, your PC's own dashboard always opens again: a PC that accepted the local and online terms at different times was wrongly treated as not set up, and its window said Reconnecting… forever.
@@ -89,7 +116,7 @@
 - Add project asks only what you decide at the start: no About or Checks and install sections, **Tasks and
   milestones** instead of Pace, and your PC's AI setup shown for all projects with links to change it in Your PC.
 - **What needs your go-ahead first** now holds Autopilot: proposals and merges that touch a kind of change on your list
-  wait for your OK; remove a kind to let it run without asking. The field suggests 14 ready-made kinds, each with what
+  wait for your approval; remove a kind to let it run without asking. The field suggests 14 ready-made kinds, each with what
   it covers, and refuses a kind already on the list.
 - The planning meeting asks which pages to picture before and after each change, and asks when your choices
   contradict your project's own rules.
