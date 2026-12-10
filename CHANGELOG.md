@@ -1,5 +1,29 @@
 # Changes
 
+## 0.15.17 — 2026-12-10
+
+- Faster on your PC: projects work side by side on your PC's cores, an approval or a merge starts at once, and on Windows the assistant no longer slows down in the background.
+- Publish has its own card, also a tab in a project's Settings: check the live site at any time, stop a host setup, and when a publish fails, see what happened step by step with its fix. GitHub Pages turns on in one press.
+- A planning meeting reads the code your request touches and offers the size the request needs.
+- On Autopilot, Needs you shows only real questions; what Autopilot approved is in Activity under By Autopilot.
+- Fewer questions, for example for an approved install that a script runs. An install that downloads a test browser says so.
+- Online access is hidden for now while the assistant on your PC is tuned.
+
+## 0.15.16 — 2026-12-06
+
+- Codex works as well as Claude: its file listings no longer stop to ask you. Codex works on your PC; Claude Code on the web stays for projects on GitHub.
+- On Autopilot, your PC approves what it found when you added the project, the built-in browser, a safe new start command and a milestone whose automatic checks pass. The checks only you can judge stay open in Needs you.
+- Adding a folder saves its first version, leaving sign-in files and files holding a key out.
+- After you approve or answer, the next task starts at once.
+
+## 0.15.15 — 2026-12-05
+
+- Ordinary reads, searches, file writes and installs by Claude and Codex no longer stop to ask you.
+- An empty project goes straight to its plan, and approved tasks show in Next up at once.
+- Try it on your PC runs the newest version.
+- Every Needs you card with technical words has Ask the Assistant.
+- The project chat starts about twice as fast. Your PC looks for updates every hour, and the terms are shorter: you accept them once after this update.
+
 ## 0.15.14 — 2026-12-04
 
 - Online access replaces Move online: your PC keeps your projects and its own dashboard, and Online access (in Your PC) lets you use that dashboard from your phone or another computer, on or off whenever you like.

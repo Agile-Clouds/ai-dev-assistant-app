@@ -57,19 +57,19 @@ You can read the install scripts before you run them: [Windows](https://ai-dev-a
 
 You choose what needs your approval. On You decide, Claude's new commands wait for you to approve them and Codex stays in its sandbox. On your PC, an AI's `git push`, `npm publish` or GitHub release is refused.
 
-Every task is saved as it goes: on GitHub, or on your PC for a folder project. A Codex cloud task is saved once your PC collects it. Development off any time, every task resuming where it stopped.
+Every task is saved as it goes: on GitHub, or on your PC for a folder project. Development off any time, every task resuming where it stopped.
 
 ## What stays on your PC
 
 A new install keeps its dashboard and its data on your PC, with no account. Your tasks, proof, rules and publish history stay there. Your AI and GitHub sign-in tokens stay on your PC and are never sent to the website.
 
-In Your PC, Online access, press Turn on, then sign in and press Allow for your PC. Your PC's own dashboard stays available. While Online access is On, our server receives your PC's latest report: projects, tasks, questions, plans, folder paths and log lines. It also receives your conversations, attached files, page pictures, alerts, activity and command results. Our server can read them; you open the online dashboard in signed-in, trusted browsers. Your source repository is not uploaded through the dashboard; attached files and dashboard records can contain code. Project keys you type online are locked in your browser for your PC. Read [Privacy and terms](https://ai-dev-assistant.agile-clouds.com/privacy) for what the dashboard receives and keeps, and the terms that apply.
+Online access, for using this dashboard from your phone or another computer, is hidden for now while the assistant on your PC is tuned. Your PC's own dashboard stays available. While Online access is On, our server receives your PC's latest report: projects, tasks, questions, plans, folder paths and log lines. It also receives your conversations, attached files, page pictures, alerts, activity and command results. Our server can read them; you open the online dashboard in signed-in, trusted browsers. Your source repository is not uploaded through the dashboard; attached files and dashboard records can contain code. Project keys you type online are locked in your browser for your PC. Read [Privacy and terms](https://ai-dev-assistant.agile-clouds.com/privacy) for what the dashboard receives and keeps, and the terms that apply.
 
 Each PC keeps its own projects. Your account links one PC at a time. Linking another PC does not transfer GitHub projects, folder projects or unfinished tasks. When the previous PC learns it was replaced, development turns OFF and its projects stay there.
 
 ## Updates and the release key
 
-Your PC checks the public version file when its dashboard opens and once a day. When a newer version is ready, **Update now** shows what changes. Your PC checks the signature, size and checksum before it installs the update. A failed update changes nothing.
+Your PC checks the public version file for a new version regularly while it runs. When a newer version is ready, **Update now** shows what changes. Your PC checks the signature, size and checksum before it installs the update. A failed update changes nothing.
 
 Release key fingerprint: `e6f8-ac27-4363-57ca`
 
