@@ -1,5 +1,23 @@
 # Changes
 
+## 0.15.19 — 2026-12-15
+
+- When an AI's provider is too busy, a planning step tries once more by itself, or on Auto moves to the other AI at once, and says so in plain words.
+- Planning fits plans of ten milestones and more. A meeting that cannot go on says so in Needs you and offers Start over.
+- Publish: Set it up for me uses the key you saved for that site, and a host's waiting sign-in names the button on its page that ends it. A publish files task you rejected comes back with Add them as a task, and the Assistant offers Publish now only where your Plan does.
+- When the network stops a milestone's install, your checks are not called failed: it tries again by itself.
+- A fix stopped by a question goes on as that fix after your answer, and a task that needs your go-ahead waits for your Merge, even on Autopilot.
+- Fewer false questions: long Codex sessions on Windows no longer ask about its settings, and a change your PC found itself is said as your PC's own finding.
+
+## 0.15.18 — 2026-12-14
+
+- A first project from idea to live site, tried on a real PC.
+- Publish sends your site's build, never its source, and its live check reads the page's own scripts and styles. A site your PC could not reach is read again, never called down.
+- Set it up for me says what the host's sign-in and the network really did.
+- A project's missing programs install from its card, behind Allow once. Try it waits for its install answer, then goes on by itself.
+- Milestone proofs picture each page their checks name, and Ready to merge shows the pages now and with the change.
+- Saving a plan no longer reinstalls the project. The Assistant answers in plain words and names only real tasks and buttons.
+
 ## 0.15.17 — 2026-12-10
 
 - Faster on your PC: projects work side by side on your PC's cores, an approval or a merge starts at once, and on Windows the assistant no longer slows down in the background.
