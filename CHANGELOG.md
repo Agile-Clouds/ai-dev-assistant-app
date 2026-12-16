@@ -1,5 +1,14 @@
 # Changes
 
+## 0.15.25 — 2026-12-17
+
+- On Linux and a Mac, the browser that task sessions and Try it pictures use starts again: Chrome no longer stops on a temporary folder whose path was too long.
+- A task's page starts beside Try it on another port when the project's own server reads PORT, so the task keeps its browser.
+- A milestone check about something a page shows only once you use it gets its own Try it pictures when the page itself looks the same as at the last milestone.
+- A page your server answers as not found, with nothing in it, is said as not found in a merge's pictures, never as a page that could not load.
+- A project whose .claude is a file gets its Claude reviews again.
+- Allow once on a card of several commands says they run now.
+
 ## 0.15.24 — 2026-12-16
 
 - On Linux, Codex builds no longer stop on a Security question about the empty files its sandbox leaves, and a Codex session removes the ones it left.
