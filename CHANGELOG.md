@@ -1,5 +1,11 @@
 # Changes
 
+## 0.15.24 — 2026-12-16
+
+- On Linux, Codex builds no longer stop on a Security question about the empty files its sandbox leaves, and a Codex session removes the ones it left.
+- Activity's Log reads as plain sentences, without the PC's command names.
+- On Linux where Claude's sandbox works, one session no longer clears another's sandbox files while it runs.
+
 ## 0.15.23 — 2026-12-16
 
 - On Linux and a Mac, Codex builds again: its sandbox check now works with Codex 0.162.
