@@ -1,5 +1,11 @@
 # Changes
 
+## 0.15.23 — 2026-12-16
+
+- On Linux and a Mac, Codex builds again: its sandbox check now works with Codex 0.162.
+- A planning meeting's next step shows from its top, not scrolled to its end.
+- When no AI can build on your PC, the alert says why, instead of saying both AIs are resting at their limits.
+
 ## 0.15.22 — 2026-12-16
 
 - After an update, an Add that failed opens Add project and says so, instead of waiting for ever.
