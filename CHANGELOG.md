@@ -1,5 +1,14 @@
 # Changes
 
+## 0.15.20 — 2026-12-16
+
+- A new Linux PC works from its first project. The home page and setup say what it needs first (curl, Git and socat), Claude's sandbox there leaves no empty files behind, and a failed Add says why, with Try again.
+- Add a project opens at its top, and its folder example follows your computer. A PC with no Git settings file yet raises no false notice.
+- Long projects keep growing: a plan of a dozen milestones and more takes new ones and can still be changed, its proofs and plan changes reach the page, and a plan saved during a build no longer stops it.
+- A milestone whose next task waits for your approval says so on the Plan.
+- A folder project's main check runs beside its work, and main takes a plan's own check of its commit instead of running it again.
+- A look check that names light and dark brings a Try it picture in each mode.
+
 ## 0.15.19 — 2026-12-15
 
 - When an AI's provider is too busy, a planning step tries once more by itself, or on Auto moves to the other AI at once, and says so in plain words.
