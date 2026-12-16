@@ -1,5 +1,10 @@
 # Changes
 
+## 0.15.22 — 2026-12-16
+
+- After an update, an Add that failed opens Add project and says so, instead of waiting for ever.
+- On a new Linux PC, the first reading of a project no longer takes Claude's empty sandbox stand-ins for the project's files.
+
 ## 0.15.21 — 2026-12-16
 
 - On a new Linux PC without socat, adding a project works again: Claude's sandbox there no longer leaves empty files behind in your project or your home folder, whatever the session does.
