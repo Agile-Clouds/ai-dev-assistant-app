@@ -1,5 +1,9 @@
 # Changes
 
+## 0.15.21 — 2026-12-16
+
+- On a new Linux PC without socat, adding a project works again: Claude's sandbox there no longer leaves empty files behind in your project or your home folder, whatever the session does.
+
 ## 0.15.20 — 2026-12-16
 
 - A new Linux PC works from its first project. The home page and setup say what it needs first (curl, Git and socat), Claude's sandbox there leaves no empty files behind, and a failed Add says why, with Try again.
