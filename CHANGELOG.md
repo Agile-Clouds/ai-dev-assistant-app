@@ -1,5 +1,9 @@
 # Changes
 
+## 0.15.26 — 2026-12-17
+
+- On Ubuntu 24.04 and newer, where the system's security settings stop Claude's sandbox from running commands, the setup window and Your PC say so: builds and fixes go to Codex, and Claude reviews and plans without running commands.
+
 ## 0.15.25 — 2026-12-17
 
 - On Linux and a Mac, the browser that task sessions and Try it pictures use starts again: Chrome no longer stops on a temporary folder whose path was too long.
