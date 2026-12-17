@@ -1,5 +1,23 @@
 # Changes
 
+## 0.15.27 — 2026-12-17
+
+- When Codex renews its own sign-in during a task, it no longer stops to ask you, and the renewed sign-in is kept in Codex's own folder.
+- No desktop notice comes while your dashboard is open and in front.
+- Try it on a project with no home page yet opens nothing and says so: a later task adds it.
+- A folder project's copy is called its backup copy everywhere.
+- A task your PC blocked says your PC stopped it, with the AI's last report below.
+- On Ubuntu, desktop notices come from AI Dev Assistant, with its logo.
+- On Linux, a project whose tests use Playwright keeps the browser its install downloads, so its checks can pass.
+- A link to one task's question opens Needs you at that card, and a press at the end of Your PC stays under the mouse.
+- The sidebar lists your projects by name, the same after a restart.
+- Where Claude reviews but cannot build on this PC, New task and Your PC say so plainly, once.
+- A name ending in s takes only an apostrophe: "Recipe Notes' plan is done".
+- A task's save leaves out the packages your PC installed.
+- Activity's Log shows each press once, and its alerts start with a capital letter.
+- In planning, a summary change whose costs stay the same goes on by itself, a plan keeps your reason when you chose other costs, and a project added from an empty folder gets its first tasks.
+- A milestone's look check gets a Try it picture that shows what it names.
+
 ## 0.15.26 — 2026-12-17
 
 - On Ubuntu 24.04 and newer, where the system's security settings stop Claude's sandbox from running commands, the setup window and Your PC say so: builds and fixes go to Codex, and Claude reviews and plans without running commands.
