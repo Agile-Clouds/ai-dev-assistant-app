@@ -1,5 +1,17 @@
 # Changes
 
+## 0.15.34 — 2026-12-21
+
+- Done no longer names an AI for an undo your PC took out by itself.
+- Activity's Log shows the Feedback you sent again.
+- A new task queued behind more than 25 others still says it starts in turn.
+- Denying main's install no longer stops Codex from running that command in your tasks.
+- On Windows, the files an AI lists for removal are removed when the project's folder path uses a short name or a mapped drive.
+- On Linux, Claude's empty placeholder files no longer count as unsaved work.
+- Allow once on Try it's card for main's install says main's packages install next.
+- A stopped winget install that ended by itself no longer asks you to restart your PC.
+- Taking pictures again after Stop the dev server no longer says it failed when there were no Try it steps to follow.
+
 ## 0.15.33 — 2026-12-20
 
 - macOS is now marked Beta: it is built and tested, but not yet used on a real Mac.
