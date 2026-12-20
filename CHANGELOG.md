@@ -1,5 +1,53 @@
 # Changes
 
+## 0.15.32 — 2026-12-20
+
+- A plan that an earlier version refused is checked once more after an update, instead of waiting until main moves.
+- A plan whose checks cannot start is saved when main's own checks could not start for the same reason, so the task that adds the project's install can run.
+- A sign-in file Codex was still writing when the PC read it is read again, instead of stopping the task on a question about Codex's settings.
+
+## 0.15.31 — 2026-12-19
+
+- A project whose install fails no longer blocks every task: the AI starts and is told the install's error, so a task that adds the missing package.json can run.
+- A task whose start fails waits, instead of trying again every second and a half.
+- A browser download cut short waits and tries again, instead of becoming a fix task.
+- A new plan for a project without a .gitignore is saved, instead of refused over its installed packages.
+- On Linux, a PC whose clock jumps (a virtual machine restored from a save) no longer takes a running AI for a leftover one.
+- Try it asks for main's install on its one card and goes on once you answer.
+- Firefox no longer offers to save a project's key as a password.
+- Smaller fixes to Needs you, the window after its 12 hours, Ask for changes, planning and wording.
+
+## 0.15.30 — 2026-12-18
+
+- On Linux, a new project's package.json reaches main again. Claude's sandbox had added it to the files Git leaves out, so the project's checks and pictures ran without its packages.
+- An AI reading each branch's newest commit no longer asks whether it publishes or deploys something.
+- A project's commands file that names no install keeps the project's install, so main's checks run with their packages.
+- A planning meeting's Add to it, on a project whose plan files hold no milestones, writes its plan instead of being refused at every Retry.
+
+## 0.15.29 — 2026-12-18
+
+- A package install the network refused waits and tries again by itself, instead of going back to the AI.
+- A failed install's reason starts at a whole line.
+- A project's header no longer says Preview running for another project's server.
+- Stop the dev server takes a milestone's Try it pictures again too, and a look check's pictures show the thing it names.
+- npm start is read as the project's start script.
+- The red GitHub CLI warning goes once Add GitHub has installed it.
+- Smaller fixes to Ask for changes, Needs you links, searches and installed packages.
+
+## 0.15.28 — 2026-12-17
+
+- On Linux, a Codex build no longer stops on a settings question when nothing changed its settings.
+- A task whose package install fails shows the install's own error, and the AI fixing it gets the same.
+- A milestone's Try it pictures wait while you use Try it, instead of failing.
+- A milestone's look check is pictured with what it names scrolled into view.
+- When a task's branch saved installed packages, asking for them to be taken out removes them all.
+- A project whose tests use Playwright, installed before 0.15.27, downloads its browser once more so its checks can pass.
+- When Codex renews its sign-in, the renewed sign-in is saved whole.
+- A project added without a name is called by the name the dashboard shows, everywhere.
+- A permission card counts the commands it shows, and Ask for changes names the round the task's row shows.
+- Activity's Log leaves out the page's own records of a press.
+- A costs card checked again keeps the picks you made.
+
 ## 0.15.27 — 2026-12-17
 
 - When Codex renews its own sign-in during a task, it no longer stops to ask you, and the renewed sign-in is kept in Codex's own folder.
