@@ -19,7 +19,7 @@ This repository holds AI Dev Assistant's install guide, [release notes](CHANGELO
 ## What you need
 
 - A Claude or ChatGPT plan, the one you already pay for. One is enough. You can use both.
-- A computer: 64-bit Windows 10 (version 1803 or later) or 11, macOS 13 or later, or 64-bit Linux. Mac and Linux need Git.
+- A computer: 64-bit Windows 10 (version 1803 or later) or 11, macOS 13 or later (Beta), or 64-bit Linux. Mac and Linux need Git.
 - A GitHub account only for projects kept on GitHub. A project can also live in a folder on your PC without GitHub.
 
 Optional paid use is off by default: you can set an extra weekly budget, or use your own Anthropic key for Claude, with a dollar cap.

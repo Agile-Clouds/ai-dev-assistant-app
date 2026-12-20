@@ -1,5 +1,14 @@
 # Changes
 
+## 0.15.33 — 2026-12-20
+
+- macOS is now marked Beta: it is built and tested, but not yet used on a real Mac.
+- A new install that main needs asks on its own Allow on this PC card, and main's checks go on once you answer.
+- Install on the "needs programs" card updates winget's list first and says so, and says who the program is installed for.
+- Answering the last card in Needs you no longer leaves the next card hidden below the window.
+- The Mac and Linux Uninstall also removes the empty GitHub line it left in your Git settings.
+- Welcome back says an AI program the Uninstall removed is not installed, instead of not signed in.
+
 ## 0.15.32 — 2026-12-20
 
 - A plan that an earlier version refused is checked once more after an update, instead of waiting until main moves.
